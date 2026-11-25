@@ -1,0 +1,75 @@
+feature,importance
+Cell_Density_(cells/mL),0.3296866326297457
+Extrusion_Pressure (kPa),0.06783527559361657
+total_polymer,0.051425410460268994
+Nozzle_Diameter_(µm),0.04324841263091805
+Nozzle_Movement_Speed_(mm/s),0.041773961722215265
+Syringe_Temperature_(°C),0.040673550266487425
+Substrate_Temperature_(°C),0.03986944367895333
+polymer_crosslinker_ratio,0.03740347707667201
+Alginate (%w/v),0.035646563184617404
+CaCl2(mM),0.03255221138092322
+total_crosslinker,0.03186863127822993
+Photocrosslinking_Duration_(s),0.027468362614023464
+Physical_Crosslinking_Durantion_(s),0.026922949500336205
+GelMA (%w/v),0.02405909090191816
+Nano/Methycellulose (%w/v),0.020798324009408353
+Gelatin (%w/v),0.01561984102890103
+Irgacure 2959 (%w/v),0.014305436224548239
+Extrusion_Rate_Volume-wise_(mL/s),0.013464668822068662
+Extrusion_Rate_Lengthwise_(mm/s),0.011936818490453303
+Alginate sulfate (%w/v),0.008669132413690096
+chamber Temperature  (°C),0.00687916529493164
+MeHA (%w/v),0.0064344368048587985
+Collagen (%w/v),0.005372383481276587
+alginate lyase (U/ml),0.00530016296261709
+Agarose (%w/v),0.005056359541728534
+hydroxyapatite (%w/v),0.004378776081187682
+HEPES (mM),0.0036293071462307424
+Fibroin/Fibrinogen (%w/v),0.0035737688446461444
+Alginate dialdehyde (%w/v),0.0033896089977828127
+Pluronic P-123 (%w/v),0.0033034552990782134
+Hyaluronic_Acid (%w/v),0.0032754311871788545
+PCL (%w/v),0.0030730049684765033
+NaCl(mM),0.0029031851550892
+glutaraldehyde (%w/v),0.0028425168187724494
+CaSO4 (%w/v),0.0018582378491224982
+BaCl2(mM),0.0017964888690557507
+PEGTA (%w/v),0.0017143906505098971
+sodium persulfate (SPS) (mM),0.0016111526087094642
+graphene oxide (%w/v),0.0015987958523135317
+pluronic F127 (%w/v),0.0015159033146929107
+Ruthenium (mM),0.0015120017823073233
+CS-AEMA (%w/v),0.001345035830648553
+LAP (%w/v),0.0012768923582685016
+bioactive glass (%w/v),0.001233536123355299
+laponite (%w/v),0.0008934104051306122
+alginate metacrylate (%w/v),0.000854684889006627
+TCP (%w/v),0.0008190225409971858
+Eosin Y (%w/v),0.0007104163794012088
+SrCl2(mM),0.0006928192672544456
+Chitosan (%w/v),0.0006488671510177367
+PLGA (%w/v),0.0006434132806309882
+CaCO3 (mM),0.0005888192081257838
+NorHA (%w/v),0.0004945106895586632
+vascular tissued-derived dECM (%w/v),0.00042660573332741104
+PEGDA (%w/v),0.0003875848491653134
+Lutrol F127 (%w/v),0.00036742688373690507
+hyaluronic acid+ Ph moieties (%w/v),0.00036198537166761677
+Gellan (%w/v),0.0003291755604025205
+trans-glutaminase (%w/v),0.0003265567223886384
+matrigel (%w/v),0.0002576977575344579
+HRP (U/ml),0.0002386206408282372
+Na2HPO4 (%w/v),0.00021941204937543434
+PVA (%wt),0.00020454062592950621
+RGD-modified alginate (%w/v),0.00017699277149593452
+PBS  (M),0.00012024338585035128
+PVA-HA (%w/v),7.827331270573854e-05
+PEG-8-SH (mM),5.672879363438136e-05
+chondroitin sulfate methacrylate (%w/v),0.0
+Genipin (%w/v),0.0
+hyaluronan metacrylate (%w/v),0.0
+PEGMA (%w/v),0.0
+poly(N-isopropylacrylamide) grafted hyaluronan (%w/v),0.0
+RGD (mM),0.0
+D-glucose (%w/v),0.0

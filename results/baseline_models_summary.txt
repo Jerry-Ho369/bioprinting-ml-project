@@ -1,0 +1,68 @@
+
+BASELINE MODELS RESULTS SUMMARY
+================================
+
+Date: 2026-05-03
+Model Type: Random Forest
+
+DATASET:
+--------
+Training samples: 936
+Test samples: 235
+Features: 74
+
+MODEL 1: PRINTABILITY PREDICTION
+---------------------------------
+Task: Classification
+Test Accuracy: 0.838
+Training Accuracy: 0.911
+Cross-validation: 0.808 (+/- 0.009)
+
+Top 3 Important Features:
+                 feature  importance
+ Cell_Density_(cells/mL)    0.130207
+Extrusion_Pressure (kPa)    0.084992
+           total_polymer    0.083241
+
+MODEL 2: CELL RESPONSE PREDICTION
+----------------------------------
+Task: Classification
+Test Accuracy: 0.749
+Training Accuracy: 0.853
+Cross-validation: 0.718 (+/- 0.019)
+
+Top 3 Important Features:
+                 feature  importance
+ Cell_Density_(cells/mL)    0.329687
+Extrusion_Pressure (kPa)    0.067835
+           total_polymer    0.051425
+
+MODEL 3: SCAFFOLD QUALITY PREDICTION
+-------------------------------------
+Task: Regression
+Test R² Score: 0.730
+Training R² Score: 0.865
+Test RMSE: 2.677
+Test MAE: 1.813
+
+Top 3 Important Features:
+                  feature  importance
+  Cell_Density_(cells/mL)    0.703642
+polymer_crosslinker_ratio    0.026135
+ Syringe_Temperature_(°C)    0.026004
+
+FILES SAVED:
+------------
+- results/models/rf_printability.pkl
+- results/models/rf_cell_response.pkl
+- results/models/rf_scaffold_quality.pkl
+- results/feature_importance_printability.csv
+- results/feature_importance_cell.csv
+- results/feature_importance_scaffold.csv
+- results/figures/04_baseline_model_results.png
+
+NEXT STEPS:
+-----------
+1. Run 04_advanced_models.py to train SVM and Neural Networks
+2. Compare all models and select the best performer
+3. Optimize hyperparameters for improved performance

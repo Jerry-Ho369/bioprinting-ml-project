@@ -1,0 +1,48 @@
+
+DATA PREPROCESSING SUMMARY
+==========================
+
+Original Data:
+--------------
+Total samples: 1171
+Total features: 77
+
+Preprocessing Steps:
+--------------------
+1. ✓ Removed non-feature columns (Reference, DOI, Cell Type)
+2. ✓ Handled missing values (filled with 0)
+3. ✓ Created 3 engineered features
+4. ✓ Scaled features using StandardScaler
+
+Final Dataset:
+--------------
+Features: 74
+Training samples: 936 (80%)
+Testing samples: 235 (20%)
+
+Target Variables:
+-----------------
+1. Printability: 4 unique values
+2. Cell Response: 5 unique values  
+3. Scaffold Quality: 11 unique values
+
+Top 5 Most Important Features:
+-------------------------------
+                     feature  importance
+     Cell_Density_(cells/mL)    0.125059
+    Extrusion_Pressure (kPa)    0.095404
+               total_polymer    0.077365
+Nozzle_Movement_Speed_(mm/s)    0.073464
+   polymer_crosslinker_ratio    0.058981
+
+Files Saved:
+------------
+- X_train/test for all 3 targets (scaled)
+- y_train/test for all 3 targets
+- scaler.pkl (for future predictions)
+- feature_names.txt
+- feature_importance.csv
+
+Next Steps:
+-----------
+Run 03_baseline_models.py to build your first ML models!

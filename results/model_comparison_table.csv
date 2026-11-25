@@ -1,0 +1,10 @@
+Target,Model,Metric,Score
+Printability,Random Forest,Accuracy,0.8382978723404255
+Printability,SVM,Accuracy,0.7702127659574468
+Printability,Neural Network,Accuracy,0.8042553191489362
+Cell Response,Random Forest,Accuracy,0.7489361702127659
+Cell Response,SVM,Accuracy,0.7063829787234043
+Cell Response,Neural Network,Accuracy,0.6510638297872341
+Scaffold Quality,Random Forest,R² Score,0.7295150767772642
+Scaffold Quality,SVM,R² Score,0.49898579291362877
+Scaffold Quality,Neural Network,R² Score,0.5920925140380859
